@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Product Order Form</title>
+</head>
+
+<body>
+
+    <center>
+        <h2>ONLINE SHOPPING ORDER FORM</h2>
+        <p>Place Your Order</p>
+    </center>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>1. Customer Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>2. Product Details</legend>
+
+            <label for="product">Product Name:</label>
+            <input type="text" id="product" name="product" placeholder="Enter product name" required>
+            <br><br>
+
+            <label for="category">Product Category:</label>
+            <select id="category" name="category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Footwear">Footwear</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Home">Home & Living</option>
+                <option value="Books">Books</option>
+            </select>
+            <br><br>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+            <br><br>
+
+            <label for="size">Size:</label>
+            <select id="size" name="size">
+                <option value="">Select Size (if applicable)</option>
+                <option value="XS">Extra Small</option>
+                <option value="S">Small</option>
+                <option value="M">Medium</option>
+                <option value="L">Large</option>
+                <option value="XL">Extra Large</option>
+                <option value="NA">Not Applicable</option>
+            </select>
+            <br><br>
+
+            <label for="color">Colour:</label>
+            <input type="color" id="color" name="color">
+            <br><br>
+
+            <label for="variation">Product Variation:</label>
+            <select id="variation" name="variation">
+                <option value="">Select Variation</option>
+                <option value="Standard">Standard</option>
+                <option value="Premium">Premium</option>
+                <option value="Basic">Basic</option>
+                <option value="Deluxe">Deluxe</option>
+            </select>
+            <br><br>
+
+            <label for="instructions">Additional Product Instructions:</label>
+            <br>
+            <textarea id="instructions" name="instructions" rows="3" cols="40"
+                placeholder="Enter any special requests"></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>3. Shipping Information</legend>
+
+            <label for="address">Shipping Address:</label>
+            <br>
+            <textarea id="address" name="address" rows="3" cols="40" required></textarea>
+            <br><br>
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city" required>
+            <br><br>
+
+            <label for="state">State:</label>
+            <input type="text" id="state" name="state" required>
+            <br><br>
+
+            <label for="postal">Postal Code:</label>
+            <input type="text" id="postal" name="postal" pattern="[0-9]{6}" maxlength="6" required>
+            <br><br>
+
+            <label for="delivery">Preferred Delivery Date:</label>
+            <input type="date" id="delivery" name="delivery" required>
+            <br><br>
+
+            <label for="time">Preferred Delivery Time:</label>
+            <select id="time" name="time" required>
+                <option value="">Select Time Slot</option>
+                <option value="Morning">Morning (9 AM – 12 PM)</option>
+                <option value="Afternoon">Afternoon (12 PM – 4 PM)</option>
+                <option value="Evening">Evening (4 PM – 8 PM)</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>4. Payment Information</legend>
+
+            <p>Select Payment Method:</p>
+
+            <input type="radio" id="upi" name="payment" value="UPI" required>
+            <label for="upi">UPI</label>
+
+            <input type="radio" id="cod" name="payment" value="COD">
+            <label for="cod">Cash on Delivery</label>
+
+            <input type="radio" id="netbanking" name="payment" value="Net Banking">
+            <label for="netbanking">Net Banking</label>
+
+            <input type="radio" id="card" name="payment" value="Card">
+            <label for="card">Debit / Credit Card</label>
+
+            <br><br>
+
+            <label for="billing">Billing Address:</label>
+            <br>
+            <textarea id="billing" name="billing" rows="3" cols="40" placeholder="Enter billing address"></textarea>
+            <br><br>
+
+            <input type="checkbox" id="same" name="same_address" value="Yes">
+            <label for="same">
+                Billing address is the same as shipping address.
+            </label>
+            <br><br>
+
+            <input type="checkbox" id="confirmation" name="confirmation" value="Confirmed" required>
+            <label for="confirmation">
+                I confirm my order details and selected payment method.
+            </label>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Place Order">
+            <input type="reset" value="Reset Order">
+        </center>
+
+    </form>
+
+</body>
+
+</html>

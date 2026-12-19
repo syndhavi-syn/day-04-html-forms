@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+
+<body>
+
+    <h1>Feedback Form</h1>
+    <p>We value your feedback. Please share your experience with us.</p>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" pattern="[A-Za-z ]+" required>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Your Experience</legend>
+
+            <p>How was your overall experience?</p>
+
+            <input type="radio" id="excellent" name="experience" value="Excellent" required>
+            <label for="excellent">Excellent</label><br>
+
+            <input type="radio" id="good" name="experience" value="Good">
+            <label for="good">Good</label><br>
+
+            <input type="radio" id="average" name="experience" value="Average">
+            <label for="average">Average</label><br>
+
+            <input type="radio" id="poor" name="experience" value="Poor">
+            <label for="poor">Poor</label>
+
+            <br><br>
+
+            <p>What did you like? (Select all that apply)</p>
+
+            <input type="checkbox" id="content" name="liked" value="Content">
+            <label for="content">Content</label><br>
+
+            <input type="checkbox" id="design" name="liked" value="Design">
+            <label for="design">Design</label><br>
+
+            <input type="checkbox" id="navigation" name="liked" value="Navigation">
+            <label for="navigation">Navigation</label><br>
+
+            <input type="checkbox" id="support" name="liked" value="Support">
+            <label for="support">Customer Support</label>
+
+            <br><br>
+
+            <label for="rating">Rate your experience:</label><br>
+
+            <select id="rating" name="rating" required>
+                <option value="">Select a rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Fair</option>
+                <option value="1">1 - Poor</option>
+            </select>
+
+            <br><br>
+
+            <label for="suggestions">Suggestions or Comments:</label><br>
+
+            <textarea id="suggestions" name="suggestions" rows="5" cols="40"
+                placeholder="Share your suggestions here..."></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Feedback</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+
+</html>

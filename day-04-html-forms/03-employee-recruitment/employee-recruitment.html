@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Recruitment Form</title>
+</head>
+
+<body>
+
+    <center>
+        <h2>EMPLOYEE RECRUITMENT FORM</h2>
+        <p>Engineering & Technology Job Application</p>
+    </center>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>1. Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Mobile:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <p>Gender:
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. Job Details</legend>
+
+            <label for="job">Job Title:</label>
+            <input type="text" id="job" name="job" required>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="CSE">Software Engineering</option>
+                <option value="AIML">AI & Machine Learning</option>
+                <option value="IT">Information Technology</option>
+                <option value="ECE">Electronics</option>
+                <option value="HR">Human Resources</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <p>Employment Type:
+                <input type="radio" id="full" name="employment" value="Full Time" required>
+                <label for="full">Full Time</label>
+                <input type="radio" id="part" name="employment" value="Part Time">
+                <label for="part">Part Time</label>
+                <input type="radio" id="intern" name="employment" value="Internship">
+                <label for="intern">Internship</label>
+            </p>
+
+            <p>Experience Level:
+                <input type="radio" id="fresher" name="experience" value="Fresher" required>
+                <label for="fresher">Fresher</label>
+                <input type="radio" id="experienced" name="experience" value="Experienced">
+                <label for="experienced">Experienced</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>3. Education Details</legend>
+
+            <label for="degree">Highest Qualification:</label>
+            <select id="degree" name="degree" required>
+                <option value="">Select Qualification</option>
+                <option value="BE">B.E.</option>
+                <option value="BTech">B.Tech</option>
+                <option value="ME">M.E.</option>
+                <option value="MTech">M.Tech</option>
+                <option value="MCA">MCA</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="college">Institution:</label>
+            <input type="text" id="college" name="college" required>
+
+            <label for="year">Passing Year:</label>
+            <input type="number" id="year" name="year" min="2000" max="2026" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>4. Technical Skills</legend>
+
+            <p>Select Your Skills:</p>
+
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label>
+
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label>
+
+            <input type="checkbox" id="cpp" name="skills" value="C++">
+            <label for="cpp">C++</label>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="sql" name="skills" value="SQL">
+            <label for="sql">SQL</label>
+
+            <br><br>
+
+            <label for="language">Other Programming Languages:</label>
+            <input type="text" id="language" name="language" list="languages">
+
+            <datalist id="languages">
+                <option value="JavaScript">
+                <option value="C">
+                <option value="C#">
+                <option value="PHP">
+                <option value="Ruby">
+                <option value="Go">
+            </datalist>
+
+            <br><br>
+
+            <label for="skilllevel">Skill Level (1–10):</label>
+            <input type="range" id="skilllevel" name="skilllevel" min="1" max="10" value="5">
+        </fieldset>
+
+        <fieldset>
+            <legend>5. Employment & Salary Details</legend>
+
+            <label for="current">Current Salary:</label>
+            <input type="number" id="current" name="current" min="0">
+
+            <label for="expected">Expected Salary:</label>
+            <input type="number" id="expected" name="expected" min="0" required>
+
+            <label for="notice">Notice Period:</label>
+            <select id="notice" name="notice" required>
+                <option value="">Select Notice Period</option>
+                <option value="Immediate">Immediate</option>
+                <option value="15 Days">15 Days</option>
+                <option value="30 Days">30 Days</option>
+                <option value="60 Days">60 Days</option>
+                <option value="90 Days">90 Days</option>
+            </select>
+
+            <label for="joining">Available Joining Date:</label>
+            <input type="date" id="joining" name="joining" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>6. Professional Links & Documents</legend>
+
+            <label for="linkedin">LinkedIn URL:</label>
+            <input type="url" id="linkedin" name="linkedin">
+
+            <label for="github">GitHub URL:</label>
+            <input type="url" id="github" name="github">
+
+            <label for="portfolio">Portfolio URL:</label>
+            <input type="url" id="portfolio" name="portfolio">
+
+            <label for="resume">Upload Resume:</label>
+            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+
+            <label for="certificate">Upload Certificates:</label>
+            <input type="file" id="certificate" name="certificate" accept=".pdf,.jpg,.jpeg,.png" multiple>
+        </fieldset>
+
+        <fieldset>
+            <legend>7. Additional Information</legend>
+
+            <label for="about">Tell Us About Yourself:</label>
+            <textarea id="about" name="about" rows="3"></textarea>
+
+            <br><br>
+
+            <input type="checkbox" id="declaration" name="declaration" required>
+            <label for="declaration">
+                I confirm that the information provided is accurate.
+            </label>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Reset Form">
+        </center>
+
+    </form>
+
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination Registration</title>
+</head>
+
+<body>
+
+    <center>
+        <h2>ONLINE EXAMINATION REGISTRATION</h2>
+        <p>Engineering Examination Portal</p>
+    </center>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>1. Candidate Details</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="regno">Registration Number:</label>
+            <input type="text" id="regno" name="regno" required>
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>2. Examination Selection</legend>
+
+            <label for="exam">Examination:</label>
+            <select id="exam" name="exam" required>
+                <option value="">Select Examination</option>
+                <option value="Semester">Semester Examination</option>
+                <option value="Arrear">Arrear Examination</option>
+                <option value="Internal">Internal Assessment</option>
+                <option value="Practical">Practical Examination</option>
+            </select>
+            <br><br>
+
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject" required>
+                <option value="">Select Subject</option>
+                <option value="Mathematics">Engineering Mathematics</option>
+                <option value="Programming">Programming</option>
+                <option value="DS">Data Structures</option>
+                <option value="DBMS">Database Management Systems</option>
+                <option value="OS">Operating Systems</option>
+                <option value="ML">Machine Learning</option>
+                <option value="Networks">Computer Networks</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>3. Examination Schedule</legend>
+
+            <label for="date">Examination Date:</label>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="time">Examination Time:</label>
+            <input type="time" id="time" name="time" required>
+            <br><br>
+
+            <label for="centre">Examination Centre:</label>
+            <select id="centre" name="centre" required>
+                <option value="">Select Centre</option>
+                <option value="Main Campus">Main Campus</option>
+                <option value="City Campus">City Campus</option>
+                <option value="Online Centre">Online Examination Centre</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>4. Examination Mode</legend>
+
+            <input type="radio" id="online" name="mode" value="Online" required>
+            <label for="online">Online</label>
+
+            <input type="radio" id="offline" name="mode" value="Offline">
+            <label for="offline">Offline</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>5. Identity Document Upload</legend>
+
+            <label for="identity">Upload Student ID Card:</label>
+            <input type="file" id="identity" name="identity" accept=".pdf,.jpg,.jpeg,.png" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>6. Special Accommodation Request</legend>
+
+            <p>Do you require special examination arrangements?</p>
+
+            <input type="radio" id="yes" name="accommodation" value="Yes" required>
+            <label for="yes">Yes</label>
+
+            <input type="radio" id="no" name="accommodation" value="No">
+            <label for="no">No</label>
+
+            <br><br>
+
+            <label for="details">Additional Requirements:</label>
+            <br>
+            <textarea id="details" name="details" rows="3" cols="40" placeholder="Mention your requirements"></textarea>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Register for Examination">
+            <input type="reset" value="Reset Form">
+        </center>
+
+    </form>
+
+</body>
+
+</html>
